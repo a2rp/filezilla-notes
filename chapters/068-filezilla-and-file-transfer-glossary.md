@@ -44,3 +44,7 @@
 
 3. **What should never be posted publicly: public key or private key?**  
    **Answer:** Private key.
+
+## References
+
+- [RFC 959: File Transfer Protocol](https://datatracker.ietf.org/doc/html/rfc959)

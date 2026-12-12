@@ -28,3 +28,7 @@ Example: an uploader’s password was shared accidentally. Disable or rotate tha
 Write a short checklist before allowing external partners to connect.
 
 **Solution:** Confirm approval and supported version; secure TLS and valid certificate; individual least-privilege accounts; limited shared folders; restricted listeners/passive ports; admin interface protected; logs and alerts enabled; backup and incident process tested; partner connection validated from outside; remove test accounts.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

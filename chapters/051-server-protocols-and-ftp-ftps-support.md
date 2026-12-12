@@ -28,3 +28,7 @@ Example: a Client profile set to SFTP will not connect to a FileZilla Server FTP
 Your server is configured for FTP with explicit TLS, while the learner selects SFTP. What should they change?
 
 **Solution:** Create or edit the profile to use the server’s configured explicit FTPS mode, host, port, and account. Verify the TLS certificate. Do not weaken the server to plain FTP just to match the mistaken profile.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

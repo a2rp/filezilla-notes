@@ -28,3 +28,7 @@ Example: move a test server to a new Windows host. Restore its configuration usi
 Prepare a small Server migration plan.
 
 **Solution:** Inventory version/configuration/data; create and verify protected backups; restore to a test host; check accounts, permissions, TLS, listeners, passive networking, and logs; test with clients; schedule DNS/firewall cutover; monitor; retain rollback; retire the old host only after approval.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

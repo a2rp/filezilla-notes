@@ -28,3 +28,7 @@ Example: a partner uploads identity documents to an incoming directory. Only aut
 A colleague requests a folder containing customer files. What should you verify first?
 
 **Solution:** Confirm their authorization and business need; select only the needed files; use an approved secure protocol and destination; check access scope and retention; avoid public links or shared passwords; verify delivery and record it according to policy.
+
+## References
+
+- [FileZilla privacy policy](https://filezilla-project.org/privacy.php)

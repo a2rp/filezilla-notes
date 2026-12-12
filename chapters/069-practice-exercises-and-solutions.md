@@ -63,3 +63,7 @@ Try each question first. The answer follows immediately so you can check your re
 
 18. **A user can connect from the office but not remotely. What evidence helps?**  
     **Answer:** Timestamp/timezone, network/VPN state, host/port/protocol, precise redacted error/log, and whether failure occurs at DNS, connect, authentication, listing, or transfer. Compare server logs and network policy.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

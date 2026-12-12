@@ -28,3 +28,7 @@ Example: if a client connects by IP address but the certificate is issued for a 
 A certificate expires next month. What should an admin plan?
 
 **Solution:** Obtain a replacement certificate for the exact client hostname, protect the private key, install it using the current version’s documented procedure, test FTPS from a staging client, communicate the change if trust details change, monitor logs, and retain a rollback plan that does not restore an expired or compromised key.
+
+## References
+
+- [RFC 4217: Securing FTP with TLS](https://www.rfc-editor.org/rfc/rfc4217)

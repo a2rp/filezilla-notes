@@ -34,3 +34,7 @@ Example: partners upload to separate incoming folders; internal reviewers downlo
 Three partners each upload monthly files; only two employees review them. Provide a safe folder/account plan.
 
 **Solution:** Create a separate incoming share and unique account for each partner, limited to its own folder and necessary upload actions. Employees receive read/review rights to all incoming folders; only designated admins manage Server configuration. Enable secure transport, logs, retention, backups, and quarterly account review. Test isolation with each account.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

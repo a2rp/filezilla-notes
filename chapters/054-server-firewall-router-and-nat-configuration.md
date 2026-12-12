@@ -28,3 +28,7 @@ Example: local clients can connect using `192.168.x.x`, while internet clients n
 A Server uses one FTPS listener and a configured passive range. What firewall scope should be requested?
 
 **Solution:** Allow the exact listener and passive range, forward them only to the stable Server address where required, and restrict source networks if policy allows. Keep admin access on a separate restricted route, then validate from an approved external client.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

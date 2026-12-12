@@ -28,3 +28,7 @@ Example: a server advertises a passive port but the router forwards a different 
 Clients can authenticate from outside but listings time out. The server is behind a router. What should the admin compare?
 
 **Solution:** Compare the configured passive port range with host firewall rules and router forwarding; verify the server advertises a reachable external address; test from outside the LAN; inspect server and client logs. Keep the management interface separate and restricted.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

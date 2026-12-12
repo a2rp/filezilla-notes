@@ -33,3 +33,7 @@ Example: external users can log in but cannot list files; LAN users work. Check 
 External FTPS clients authenticate but uploads fail. What evidence and checks belong in the report?
 
 **Solution:** Include timestamp/timezone, protocol and TLS mode, source network, exact error and redacted client log, account role, destination path, and whether downloads/listings work. Check server logs, passive address/ports, firewall/NAT forwarding, write permission, quota, and disk space. Test a small non-sensitive file after correcting one cause.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

@@ -28,3 +28,7 @@ For a batch, maintain a manifest with filenames and expected sizes. Check for sk
 A release contains 30 files; queue shows 29 successful and one skipped. What do you do?
 
 **Solution:** Identify the skipped file and its collision reason; compare the expected manifest to remote contents; decide whether the destination version is already correct or needs a deliberate rename/overwrite; verify size/checksum for critical files; then record the final state. Do not mark the release complete until all expected files are accounted for.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

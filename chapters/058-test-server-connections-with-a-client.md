@@ -28,3 +28,7 @@ Example test matrix: (1) valid user connects securely; (2) invalid user is rejec
 A read-only report account and an uploader account are ready. What should each be tested for?
 
 **Solution:** Read-only account: secure login, expected listing and download, denied upload/delete, denied unrelated folder. Uploader: secure login, allowed create/upload in incoming folder, denied read of unrelated data and denied administrative access. Record expected and actual results and inspect logs.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

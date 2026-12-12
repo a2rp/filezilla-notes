@@ -28,3 +28,7 @@ Example: allow a static office egress address for an internal-only service. Remo
 An admin wants to restrict access to office and VPN addresses. What steps reduce lockout risk?
 
 **Solution:** Confirm stable office/VPN egress addresses, keep an approved recovery route, schedule the change, apply the list, test from office and VPN accounts, review logs, and document how addresses are updated. Continue to require secure authentication and least privilege.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

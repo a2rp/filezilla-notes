@@ -28,3 +28,7 @@ Example: after an update, clients can connect but TLS fails. Compare the Serverâ
 List the key stages of a safe update.
 
 **Solution:** Announce window; review release and compatibility; test in staging; back up; stop/upgrade using documented steps; verify service, TLS, users, folders, and transfers; monitor logs; communicate completion; use rollback if critical checks fail.
+
+## References
+
+- [FileZilla Server download](https://filezilla-project.org/download.php?type=server)

@@ -28,3 +28,7 @@ Example: a user reports a timeout at 10:15. Search the server log around that ti
 List five signals for a small file-transfer server.
 
 **Solution:** Service availability; authentication failures; transfer success/failure counts; disk space; TLS certificate expiry; abnormal connection volume; backup status are useful signals. Define alert thresholds and who responds.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

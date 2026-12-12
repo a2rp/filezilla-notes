@@ -57,3 +57,7 @@ Plan a transfer of a harmless local test file to a staging server. Your plan mus
 ## Course completion
 
 You have covered FileZilla Client workflows, FTP/FTPS/SFTP distinctions, transfer safety, common network issues, Server administration concepts, security, verification, and applied projects. For real deployments, always confirm details against the installed product version and the service administrator’s requirements.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

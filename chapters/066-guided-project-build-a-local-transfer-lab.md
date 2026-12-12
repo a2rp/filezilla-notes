@@ -36,3 +36,7 @@ A successful connection should show a verified server identity, an authenticated
 **Challenge:** Upload succeeds but download returns permission denied. What do you check?
 
 **Solution:** Review the account’s read/download permission for that share, underlying filesystem permissions, and the exact remote path. Adjust only the minimum lab permission needed, reconnect, retest, and restore the intended restriction after the exercise.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

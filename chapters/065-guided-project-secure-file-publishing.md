@@ -43,3 +43,7 @@ Put only harmless sample content in these files. Do not include `.env`, private 
 **Challenge:** The remote directory already contains `index.html`. How do you avoid destroying it before review?
 
 **Solution:** Do not blindly overwrite it. Use a separate staging subfolder or a unique filename such as `index-preview.html`, verify the path, and obtain approval. Keep a backup and use a reviewed promotion process for production.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

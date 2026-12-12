@@ -49,3 +49,7 @@ Use the secure protocol supported by the chosen service. Verify certificates or 
 - No private files in public destinations.
 - Queue outcomes and integrity checks reviewed.
 - Logs, backups, retention, and incident contacts documented.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)
