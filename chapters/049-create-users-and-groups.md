@@ -28,3 +28,7 @@ Example group plan: `Uploaders` can write to `/incoming`; `Reviewers` can read `
 A team needs one person to download reports and another to upload new reports. Define minimal permissions.
 
 **Solution:** Give the downloader read/list access only to the approved report folder. Give the uploader create/write access only to the incoming folder, with overwrite/delete disabled unless specifically required. Use distinct accounts and test both roles.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

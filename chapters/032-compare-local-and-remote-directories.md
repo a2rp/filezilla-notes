@@ -28,3 +28,7 @@ Example: the local folder contains `home.html` and `logo.png`; the remote folder
 A comparison marks three remote-only files. Should you delete them automatically?
 
 **Solution:** No. Confirm they are not needed, understand whether filters hide local counterparts, check the correct paths, and obtain authorization before deleting remote-only files. Comparison highlights differences; it does not decide which copy is correct.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)

@@ -34,3 +34,7 @@ Example: a lab service listens on a chosen FTP control port and uses explicit TL
 A colleague plans to open every port on the server “until FileZilla works.” What is a safer approach?
 
 **Solution:** Identify the configured protocol, control listener, and required data-port range; allow only those ports and intended source networks. Keep administration access restricted, enable secure transport, and test one stage at a time with a low-privilege account.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

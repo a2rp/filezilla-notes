@@ -28,3 +28,7 @@ Example checklist: `Profile: Staging`, `Remote path: /preview/releases`, `Source
 Write a short pre-transfer checklist for a teammate.
 
 **Solution:** Confirm the named profile and secure protocol; verify server identity; open the approved remote folder; select the correct local source; check filters and hidden files; review overwrite prompts; start transfer; wait for final queue status; verify destination and report issues without sharing secrets.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)

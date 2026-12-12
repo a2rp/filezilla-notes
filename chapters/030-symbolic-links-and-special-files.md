@@ -26,3 +26,7 @@ Example: `/site/current` may link to `/releases/2026-12`. If the server account 
 A remote `current` entry points to a release directory, but FileZilla reports permission denied. What is the safe next step?
 
 **Solution:** Do not delete or replace the link. Ask the server owner to confirm the target path and account access. The server may intentionally prevent following links outside the assigned directory.
+
+## References
+
+- [RFC 959: File Transfer Protocol](https://datatracker.ietf.org/doc/html/rfc959)

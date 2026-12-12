@@ -28,3 +28,7 @@ After installation, verify that the service starts as expected, that an administ
 Plan a first installation for learning only.
 
 **Solution:** Use a supported Windows test computer or isolated VM; download the current official installer; use a private lab network; install and record the version; keep external firewall access closed; create a limited test account and folder; configure secure access before any broader network test; remove lab credentials and data afterward.
+
+## References
+
+- [FileZilla Server download](https://filezilla-project.org/download.php?type=server)

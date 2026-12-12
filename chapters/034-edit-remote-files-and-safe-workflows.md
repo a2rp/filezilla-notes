@@ -28,3 +28,7 @@ Another user may change the remote file while you are editing. If you upload you
 You need to correct a typo in a production HTML page. Give a cautious procedure.
 
 **Solution:** Confirm authorization, download and back up the page, edit and preview locally, coordinate with other editors, upload to the exact intended path, review the overwrite prompt, wait for a successful queue result, then verify the live file/content and retain a rollback copy.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

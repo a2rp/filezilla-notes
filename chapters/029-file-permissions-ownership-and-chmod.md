@@ -28,3 +28,7 @@ Example: a page returns “permission denied.” Do not immediately set everythi
 A website file cannot be read by the web service. Describe a safe investigation.
 
 **Solution:** Check the server error, file owner, parent-directory traversal permissions, and the application’s required permissions. Ask the admin for the minimum allowed change, record current values, change only the necessary file or folder, and test. Do not apply broad recursive `777` permissions.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)

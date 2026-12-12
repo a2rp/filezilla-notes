@@ -28,3 +28,7 @@ A result name alone is not enough. Check its path, size, timestamp, and account 
 Search returns `/draft/report.csv` and `/approved/report.csv`. The task asks for the approved report. What do you transfer?
 
 **Solution:** Verify the full path `/approved/report.csv`, check metadata or approval context, then download that exact result. Do not choose by filename alone.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

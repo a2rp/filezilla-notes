@@ -38,3 +38,7 @@ These are possibilities, not one-to-one diagnoses. Read the exact message and su
 Classify: (a) “Could not connect to server”; (b) “Login successful, cannot list directory”; (c) “Upload failed: permission denied.”
 
 **Solution:** (a) network/host/port/service stage; (b) data connection, path, or read permission; (c) destination write permission, quota, or storage. Use the exact log and admin-side evidence to confirm.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

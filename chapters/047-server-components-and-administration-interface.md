@@ -32,3 +32,7 @@ Restrict the admin interface to trusted local administrators or an approved mana
 A small team has one server admin and five people who only upload files. How should access be divided?
 
 **Solution:** Keep admin controls limited to the administrator. Give each uploader a least-privilege file-transfer account with access only to the required shared folder. Review access regularly and test using a non-admin account.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

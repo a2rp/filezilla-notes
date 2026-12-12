@@ -28,3 +28,7 @@ Start with no access, then add only required actions. Separate upload and downlo
 External partners upload files; internal staff download and review them. Propose separate areas.
 
 **Solution:** Provide a partner-specific incoming folder limited to create/upload and necessary listing; provide internal reviewers read/write access only to their review area; keep sensitive archives separate; disable broad delete/overwrite unless required; test with representative accounts and log access.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/FileZilla_Server)

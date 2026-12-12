@@ -33,3 +33,7 @@ Example: move a staging SFTP profile but do not copy the saved production passwo
 A new workstation needs your old test and production sites. Describe a cautious restore.
 
 **Solution:** Use an approved backup/export, inspect for credentials, import the required profiles, verify each hostname/protocol/port and host identity, reconfigure credentials or keys securely, test staging first, and confirm production access with the admin. Delete temporary copies after verifying the migration.
+
+## References
+
+- [FileZilla FAQ](https://wiki.filezilla-project.org/FAQ)

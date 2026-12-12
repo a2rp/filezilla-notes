@@ -28,3 +28,7 @@ Example: the company network requires an HTTP proxy for outbound browsing but pr
 A saved SFTP site works from the office but times out at home. What should you report and check?
 
 **Solution:** Report the timestamp, network used, VPN state, host/port, and redacted log. Confirm whether remote access requires VPN, whether DNS differs, and whether the home network blocks the required outbound port. Keep the secure protocol and validate the host key.
+
+## References
+
+- [FileZilla Site Manager](https://wiki.filezilla-project.org/Site_Manager)

@@ -28,3 +28,7 @@ If expected files are missing, inspect the filter rules and hidden-file display 
 You are uploading a site folder and notice `.htaccess` is hidden. What do you do?
 
 **Solution:** Confirm whether the site requires it, review filters and hidden-file settings, then transfer only if authorized. Keep secret configuration files such as `.env` out of public directories. Verify the expected file list afterward.
+
+## References
+
+- [FileZilla filename filters](https://wiki.filezilla-project.org/Filename_filters)

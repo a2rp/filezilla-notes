@@ -28,3 +28,7 @@ Some settings send periodic signals or keep a connection from being considered i
 A transfer stops once during a network outage, then the network returns. Another transfer fails instantly with “access denied.” What is the next step for each?
 
 **Solution:** For the interrupted transfer, inspect the partial file and retry/resume if safe and supported. For “access denied,” stop retrying and ask the server administrator to confirm the account’s rights and destination folder.
+
+## References
+
+- [FileZilla Site Manager](https://wiki.filezilla-project.org/Site_Manager)

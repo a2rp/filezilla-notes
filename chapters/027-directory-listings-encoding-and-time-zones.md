@@ -28,3 +28,7 @@ Example: a file uploaded at 09:00 local time appears as 16:00 remotely. If the s
 A remote file appears to have a newer date but the size matches an old local copy. What should you verify?
 
 **Solution:** Confirm server and local time zones, check the exact filename and size, inspect the transfer result, and compare checksums or file contents if possible. Do not rely on a timestamp alone.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)

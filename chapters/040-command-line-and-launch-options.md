@@ -35,3 +35,7 @@ Never put a real password in a command-line URL or script. Command history, logs
 Create a shortcut that opens FileZilla with the local folder `C:\Training Files`. What safety detail matters?
 
 **Solution:** Use the supported local-path option for the installed version and quote the path because it contains a space. Do not include a password or private key secret in the shortcut. Verify that the Client opens the intended folder before connecting.
+
+## References
+
+- [FileZilla documentation](https://wiki.filezilla-project.org/Documentation)

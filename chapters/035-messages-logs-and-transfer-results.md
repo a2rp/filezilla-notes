@@ -28,3 +28,7 @@ Logs can include hostnames, usernames, remote paths, IP addresses, and sometimes
 A remote listing fails. What information helps an admin without exposing secrets?
 
 **Solution:** Give approximate timestamp/timezone, host or service identifier through the approved private channel, protocol and mode, network location, exact error text, and a short redacted log excerpt showing the sequence. Never include passwords or private keys.
+
+## References
+
+- [FileZilla logging](https://wiki.filezilla-project.org/Logging)

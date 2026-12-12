@@ -28,3 +28,7 @@ FileZilla Server supports FTP and FTP over TLS configurations; do not assume it 
 A team wants to exchange confidential customer files over the internet. What must be considered before choosing FileZilla Server?
 
 **Solution:** Assess current platform/version support, secure FTPS configuration, user and folder isolation, certificate management, firewall/NAT, monitoring, backups, updates, incident response, and compliance. Get security approval and compare managed services; do not expose a default or unreviewed server.
+
+## References
+
+- [FileZilla Server documentation](https://wiki.filezilla-project.org/Documentation)

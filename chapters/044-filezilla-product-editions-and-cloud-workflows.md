@@ -28,3 +28,7 @@ Example: a team needs to send sample images to a cloud bucket. Confirm the provi
 A company has an SFTP host and an object-storage bucket. What should you compare before choosing a route?
 
 **Solution:** Compare approved protocol/provider support, identity and secret handling, access policies, retention/versioning, network path, audit logs, destination semantics, cost/quotas if applicable, and recovery behavior. Test the chosen route in a non-production location.
+
+## References
+
+- [FileZilla Client features](https://filezilla-project.org/client_features.php)

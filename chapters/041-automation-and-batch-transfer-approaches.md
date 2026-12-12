@@ -28,3 +28,7 @@ Example: a nightly report upload can use a dedicated low-privilege account, send
 A report must be sent nightly. Propose a safe design without placing a password in the script.
 
 **Solution:** Use an organization-approved transfer tool with a dedicated low-privilege service account and a supported key/secret store. Restrict file pattern and destination, define collision and retry policies, log each file and outcome, verify integrity, alert on failure, and test the complete schedule in staging before production.
+
+## References
+
+- [FileZilla documentation](https://wiki.filezilla-project.org/Documentation)

@@ -32,3 +32,7 @@ If credentials may have leaked, tell the service owner immediately. Rotate passw
 Before sending a folder to a public site, list five things to verify.
 
 **Solution:** Confirm authorization; exact local source; exact remote destination; no secrets/private data; correct filters and hidden files; overwrite policy; secure protocol and verified server identity. Then monitor the queue and inspect the result.
+
+## References
+
+- [FileZilla security documentation](https://wiki.filezilla-project.org/Documentation)

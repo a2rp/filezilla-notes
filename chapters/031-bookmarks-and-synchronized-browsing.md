@@ -32,3 +32,7 @@ Before a synchronized transfer, compare the path shown on both sides. Turn the f
 A bookmark named `site` points to staging, but you also have a production account. How should you reduce mistakes?
 
 **Solution:** Rename bookmarks and profiles explicitly (`Staging - ...`, `Production - ...`), verify the selected profile and remote path before each upload, and use a harmless test file in staging. Do not rely only on pane alignment.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)

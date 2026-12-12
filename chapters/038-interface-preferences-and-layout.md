@@ -28,3 +28,7 @@ Example: setting the default local folder to `C:\Practice` reduces navigation du
 You need a layout for routine practice. Which areas should remain visible and why?
 
 **Solution:** Keep local and remote panes visible to confirm source and destination, the message log for connection stages, and the transfer queue for per-file results. Adjust widths to read full paths and names, then save or retain the preference as appropriate.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)
