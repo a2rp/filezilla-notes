@@ -43,3 +43,7 @@ If the log says authentication succeeded but the remote pane stays blank, the co
 A client connects and logs in, but directory listings time out. Give two likely areas to inspect.
 
 **Solution:** Inspect active/passive mode and the server’s data-port/firewall/NAT configuration. Also read the log to determine whether the server refused the data connection or the network timed out.
+
+## References
+
+- [RFC 959: File Transfer Protocol](https://datatracker.ietf.org/doc/html/rfc959)

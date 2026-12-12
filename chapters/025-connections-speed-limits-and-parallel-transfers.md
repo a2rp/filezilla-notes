@@ -28,3 +28,7 @@ Record file count, total size, elapsed time, and error count. A faster transfer 
 A batch of small files is slow, but the server allows only four simultaneous sessions. How do you test performance safely?
 
 **Solution:** Use no more than the authorized four connections, measure a small representative batch at a conservative setting, then change one concurrency or speed-limit setting at a time. Record duration and errors; keep the best reliable configuration without exceeding server limits.
+
+## References
+
+- [FileZilla Site Manager transfer settings](https://wiki.filezilla-project.org/Site_Manager)

@@ -32,3 +32,7 @@ If a destination already contains the same name, the software may ask whether to
 You have local `C:\Practice\draft.txt` and remote `/shared/draft.txt`. You want a copy of the local file on the server but must preserve the remote file if it exists.
 
 **Solution:** First inspect the remote folder. If the name exists, choose a deliberate new name such as `draft-local-copy.txt`; otherwise upload as `draft.txt`. Confirm the queue result and inspect the remote listing. Never blindly accept overwrite.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

@@ -32,3 +32,7 @@ Connect once, validate the host identity, inspect the remote path, and perform a
 Create a plan for a test server and a production server with different hostnames. What naming and review rules reduce mistakes?
 
 **Solution:** Name the entries clearly, for example `Test - SFTP` and `Production - SFTP`. Keep their hostnames distinct, verify each host key/certificate, and check the selected profile and remote folder before every production upload. Store credentials only according to policy.
+
+## References
+
+- [FileZilla Site Manager](https://wiki.filezilla-project.org/Site_Manager)

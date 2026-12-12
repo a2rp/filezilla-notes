@@ -30,3 +30,7 @@ Import only a file from a trusted source. Review every imported host, protocol, 
 You are moving a test connection to a new laptop. Describe a cautious migration.
 
 **Solution:** Export only the needed test profile if the application supports that choice. Protect the export, inspect it for credentials, transfer it through an approved channel, import it, verify the hostname/protocol/port, and configure authentication securely on the new laptop. Test against the lab before using production.
+
+## References
+
+- [FileZilla Site Manager](https://wiki.filezilla-project.org/Site_Manager)

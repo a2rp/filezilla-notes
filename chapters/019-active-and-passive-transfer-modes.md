@@ -28,3 +28,7 @@ Example: a home user can log in to an FTP server but cannot list directories. Pa
 A laptop is behind a home router; FTP login works but listing times out. Which mode is a reasonable test, and what must the server have configured?
 
 **Solution:** Passive mode is a reasonable test. The server needs a reachable advertised address and an allowed passive-port range. The exact log and admin configuration still determine the fix.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

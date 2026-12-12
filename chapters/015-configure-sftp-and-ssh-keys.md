@@ -35,3 +35,7 @@ Example: `training.example.test`, port `2222`, username `student`, private key `
 Write a four-step plan to test a new SFTP profile without changing important files.
 
 **Solution:** Confirm host/port/user/key; verify the host fingerprint; connect and inspect the assigned remote directory; download one harmless test file or upload a uniquely named test file only if authorized; confirm the result and remove the test copy if appropriate.
+
+## References
+
+- [Key-based authentication with SFTP](https://wiki.filezilla-project.org/Howto)

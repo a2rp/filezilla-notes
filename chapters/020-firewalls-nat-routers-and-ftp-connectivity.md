@@ -28,3 +28,7 @@ Example: a server accepts logins from the office LAN but not from outside. It ma
 A user can log in with FTPS but directory listings time out from home. What useful facts should they send the administrator?
 
 **Solution:** Provide timestamp and timezone, hostname/profile name (without password), exact protocol/mode, network location (home/VPN), whether login succeeds, the precise listing error and relevant redacted log lines, and whether a permitted passive-mode test changes the symptom. Ask the admin to check advertised address, passive range, and firewall/NAT rules.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

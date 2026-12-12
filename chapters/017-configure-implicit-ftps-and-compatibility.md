@@ -33,3 +33,7 @@ Example: a legacy appliance says “implicit FTP over TLS, custom port 990.” C
 Service A requires explicit FTPS; Service B requires implicit FTPS. How should you prevent mixing them up?
 
 **Solution:** Create separate clearly named profiles, such as `Service A - Explicit FTPS` and `Service B - Implicit FTPS`, each with its exact host, mode, and port. Verify the certificate and selected profile before transferring.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

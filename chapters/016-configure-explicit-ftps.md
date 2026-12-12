@@ -28,3 +28,7 @@ Example: an admin says “explicit FTPS, hostname `uploads.example.test`, port 2
 The server owner confirms explicit FTPS, but the Client log reports a TLS negotiation failure. Name three checks.
 
 **Solution:** Confirm the Client is set to explicit TLS rather than implicit TLS or SFTP; verify the host and port; inspect certificate validity and server TLS configuration. Ask the admin whether the server requires a particular TLS policy. Do not fall back to plain FTP with real credentials.
+
+## References
+
+- [RFC 4217: Securing FTP with TLS](https://www.rfc-editor.org/rfc/rfc4217)

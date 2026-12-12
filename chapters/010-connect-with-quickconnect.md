@@ -36,3 +36,7 @@ Your administrator says: “Host `transfer.example.test`, SFTP, port 22, user `t
 An admin gives host `sftp.example.test`, port `2222`, username `learner`, and a private key already installed on your computer. What protocol and authentication method should you use?
 
 **Solution:** Select SFTP, use port `2222`, username `learner`, and configure the specified SSH private key. Verify the host key on first connection before sending files.
+
+## References
+
+- [Using Quickconnect](https://wiki.filezilla-project.org/Using)

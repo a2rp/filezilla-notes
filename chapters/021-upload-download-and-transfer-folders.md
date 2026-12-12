@@ -28,3 +28,7 @@ A safe first transfer uses a uniquely named sample file. Confirm the remote dest
 Local `/Practice/site/index.html` must be copied to remote `/staging/site`. Describe the setup and verification.
 
 **Solution:** Open the local `site` folder and remote `/staging/site` folder, confirm both paths, upload `index.html`, wait for a successful queue result, and verify the remote filename and size. Do not upload to production until the test is approved.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

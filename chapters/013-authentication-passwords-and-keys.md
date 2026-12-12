@@ -36,3 +36,7 @@ Example: an admin provides user `learner` and says “SFTP with your approved ke
 You accidentally sent your private key to a public channel. What should happen next?
 
 **Solution:** Treat the key as compromised. Notify the server administrator immediately, ask them to revoke/remove its public-key authorization, create or obtain a replacement key using approved guidance, and update the client only after the new key is authorized. Deleting the public message alone is not enough.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

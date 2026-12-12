@@ -73,3 +73,7 @@ Create a local folder named `filezilla-practice`. Inside it, create two harmless
 - A transfer needs a destination, a protocol, and permission to access the relevant files.
 - Check the destination before uploading, downloading, overwriting, or deleting.
 - Learn in a harmless practice environment before working with valuable data.
+
+## References
+
+- [FileZilla Client documentation](https://wiki.filezilla-project.org/Documentation)

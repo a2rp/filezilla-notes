@@ -39,3 +39,7 @@ Do not paste passwords into screenshots or share logs without checking them for 
 You see a successful login message, a remote folder path you do not recognize, and no failed queue items. What should you do before uploading?
 
 **Solution:** Stop and confirm the intended remote directory with the server owner. Navigate to the correct folder and verify the displayed path. A successful login does not prove that the currently open folder is the right destination.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

@@ -41,3 +41,7 @@ The Server product is for hosting connections, not merely browsing files. Its ad
 A team member sends `logo.png` from a laptop to a remote shared folder. Identify the client, server, source, and destination.
 
 **Solution:** The laptop running Client is the client; the remote machine is the server; `logo.png` in the laptop’s local folder is the source; the chosen remote folder is the destination. Verify the destination before starting.
+
+## References
+
+- [FileZilla Client features](https://filezilla-project.org/client_features.php)

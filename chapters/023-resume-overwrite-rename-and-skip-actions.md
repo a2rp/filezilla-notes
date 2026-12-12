@@ -33,3 +33,7 @@ If a network interruption leaves a partial file, inspect its name, size, and tim
 The server has `invoice.csv`; your local file has the same name but is an unapproved draft. What should you do?
 
 **Solution:** Do not overwrite the approved remote file. Skip the transfer or rename the local draft to a clearly marked name in an authorized test folder. Get approval before replacing production data.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

@@ -28,3 +28,7 @@ If a file opens incorrectly, compare source and destination sizes and, when poss
 Choose a safe transfer type for `banner.jpg`, `notes.txt`, and `mystery.dat`.
 
 **Solution:** `banner.jpg` is binary. `notes.txt` is plain text and may use ASCII if line-ending translation is required; otherwise binary preserves exact bytes. `mystery.dat` should be treated as binary unless its format is known to be text. Check integrity after transfer.
+
+## References
+
+- [FileZilla usage instructions](https://wiki.filezilla-project.org/Using)

@@ -34,3 +34,7 @@ For SFTP, verify the server host key the first time and investigate unexpected k
 Match each admin note: (a) “SSH key, SFTP”; (b) “FTP with explicit TLS”; (c) “FTP only on isolated test network.”
 
 **Solution:** (a) SFTP; (b) FTPS with explicit TLS; (c) plain FTP only for that controlled test case. Do not reuse an exposed password on the unencrypted test connection.
+
+## References
+
+- [RFC 4217: Securing FTP with TLS](https://www.rfc-editor.org/rfc/rfc4217)

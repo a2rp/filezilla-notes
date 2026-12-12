@@ -32,3 +32,7 @@ Updates can fix bugs and security issues. Use the application’s normal update 
 For each goal choose Client or Server: (a) connect to an existing SFTP host; (b) let a controlled lab accept connections.
 
 **Solution:** (a) Client; (b) Server. In (b), installation alone is not enough: configure the server and restrict access before exposing it to a network.
+
+## References
+
+- [Download FileZilla Client](https://filezilla-project.org/download.php?type=client)

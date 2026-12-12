@@ -28,3 +28,7 @@ Example: a vendor says “FTP access available.” Before uploading invoices, as
 A client asks you to upload a confidential contract to a plain FTP host. What do you do?
 
 **Solution:** Do not upload it. Request a supported secure method and verified connection details, or use an organization-approved secure file-sharing process. Explain that plain FTP does not protect the credentials or file contents.
+
+## References
+
+- [RFC 959: File Transfer Protocol](https://datatracker.ietf.org/doc/html/rfc959)

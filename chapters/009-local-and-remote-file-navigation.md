@@ -32,3 +32,7 @@ Some servers contain hidden configuration files. They may be hidden by default o
 You need to download remote `/reports/annual.csv` into local `C:\Users\Asha\Downloads`. What must be open on each side?
 
 **Solution:** On the remote side, open `/reports` and select `annual.csv`. On the local side, open the Downloads folder. Start a download and verify that the local file appears there.
+
+## References
+
+- [Using FileZilla](https://wiki.filezilla-project.org/Using)

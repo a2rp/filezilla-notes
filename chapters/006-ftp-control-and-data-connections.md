@@ -36,3 +36,7 @@ A mode setting alone cannot repair a blocked network. For example, choosing pass
 A log shows “connected,” “user logged in,” then “directory listing timed out.” Is it most likely an authentication failure or a data-path failure? What should you inspect?
 
 **Solution:** It is more likely a data-path failure. Check passive/active mode, the server’s advertised address, and firewall/router rules for the relevant data ports; use the precise log text to narrow the cause.
+
+## References
+
+- [FileZilla network configuration](https://wiki.filezilla-project.org/Network_Configuration)

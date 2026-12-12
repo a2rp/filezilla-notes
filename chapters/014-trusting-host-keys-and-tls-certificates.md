@@ -28,3 +28,7 @@ Example: your SFTP login works on one day, then the Client warns that the host k
 A hosting provider announces a maintenance window and a new SFTP host-key fingerprint. Your Client shows the same new fingerprint afterward. What should you check?
 
 **Solution:** Confirm that the announcement came from the real provider through a trusted channel, compare the complete fingerprint exactly, verify the maintenance explanation and hostname, then accept/update the identity only according to policy. If any detail differs, do not connect.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))

@@ -28,3 +28,7 @@ Some workflows let you control the order in which tasks are processed. Prioritiz
 You queued 20 reports. The queue shows 18 successful and 2 failed. What is your follow-up checklist?
 
 **Solution:** Record the two filenames and exact errors; confirm the 18 successful files exist at the right destination; diagnose the two failures (permissions, connectivity, name, or storage); retry only after fixing the cause; then compare the expected list with the final remote contents.
+
+## References
+
+- [FileZilla Client tutorial](https://wiki.filezilla-project.org/FileZilla_Client_Tutorial_(en))
